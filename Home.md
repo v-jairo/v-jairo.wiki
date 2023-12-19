@@ -1,22 +1,14 @@
-# Documentación del Proyecto
+# Mesa de Ayuda
 
-Bienvenido a la documentación de nuestro proyecto. Esta wiki proporciona información detallada sobre la instalación, configuración y uso de nuestro servicio.
+¡Bienvenido a nuestra Mesa de Ayuda! Aquí encontrarás información útil para resolver problemas comunes y entender los mensajes de error del servicio.
 
-## Instalación
+## Errores Comunes
 
-Siga estos pasos para instalar el servicio en su entorno:
+### Error 404 - Página No Encontrada
 
-1. Clone este repositorio: `git clone https://github.com/tu-usuario/tu-repo.git`
-2. Navegue al directorio del proyecto: `cd tu-repo`
-3. Ejecute el script de instalación: `./install.sh`
+Este error ocurre cuando se intenta acceder a una ruta que no existe. Asegúrate de que la URL esté escrita correctamente y que la ruta sea válida.
 
-## Configuración
+<span style="color:red">Ejemplo de mensaje de error:</span>
 
-La configuración del servicio se encuentra en el archivo `config.yaml`. Aquí puede personalizar diferentes aspectos, como API keys, rutas de archivos, etc.
-
-## Uso del Servicio
-
-Una vez instalado y configurado, puede iniciar el servicio ejecutando el siguiente comando:
-
-```bash
-./start-service.sh
+```plaintext
+Error 404: Página no encontrada. La ruta '/ruta-no-valida' no existe en el servicio.
